@@ -1,0 +1,8 @@
+:root { color-scheme: dark; }
+body { margin: 0 auto; max-width: 720px; padding: 32px 20px 64px; background: #14101c; color: #ece4d6; font: 17px/1.6 system-ui, "Noto Sans", sans-serif; }
+h1 { color: #f2c35b; font-size: 30px; margin: 0 0 4px; }
+h2 { color: #f2c35b; font-size: 21px; margin: 36px 0 6px; }
+a { color: #8fd0ff; }
+nav { margin: 14px 0 26px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+section { border-top: 1px solid #3a3446; padding-top: 6px; margin-top: 34px; }
+small { color: #a79fb3; }
